@@ -12,6 +12,8 @@ Page {
     property bool haveSessionKey
     property bool cliInstalled
 
+    // Removed the "000..." assignments as QML has no way to zero memory and so this made no difference.
+
     Component.onCompleted: {
 
         recheckInstallation.start("op", ["--version"]);
@@ -192,14 +194,10 @@ Page {
                         pageBusyLabel.text = qsTr("Signing in...");
                         pageBusyLabel.running = true;
                         addShorthandAndSignIn.start("op", ["account", "add", "--address", domainTextField.text, "--email", emailTextField.text, "--secret-key", secretKeyTextField.text, "--shorthand", "quaycentsfos", "--signin", "--raw"]);
-                        emailTextField.text = "0000000000000000000000000000000000000000000000000000000000000000";
                         emailTextField.text = "";
-                        domainTextField.text = "0000000000000000000000000000000000000000000000000000000000000000";
                         domainTextField.text = "";
-                        secretKeyTextField.text = "0000000000000000000000000000000000000000000000000000000000000000";
                         secretKeyTextField.text = "";
                         addShorthandAndSignIn.write(masterPasswordTextField.text + "\n");
-                        masterPasswordTextField.text = "0000000000000000000000000000000000000000000000000000000000000000";
                         masterPasswordTextField.text = "";
 
                     }
