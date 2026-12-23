@@ -10,6 +10,8 @@ Page {
     property bool haveSessionKey
     property bool checkingShorthand
 
+    // Removed the "000..." assignments as QML has no way to zero memory and so this made no difference.
+
     onStatusChanged: {
 
         if (status === PageStatus.Active) {
@@ -22,7 +24,6 @@ Page {
                 itemSearchModel.clear();
                 favItemsModel.clear();
                 vaultListModel.clear();
-                currentSession = "000000000000000000000000000000000000000000000000000000000000000000000000";
                 currentSession = "";
                 getToSetupPage.visible = false;
                 skippingVaultScreen = false; // this needs to be switched back to false in order to allow signin, will later be set to Settings value.
@@ -157,7 +158,7 @@ Page {
 
                     onTextChanged: {
 
-                        if (text === "" || text === "0000000000000000000000000000000000000000000000000000000000000000") {
+                        if (text === "") {
 
                             loginButton.opacity = 0.0;
                             loginButton.enabled = false;
@@ -188,7 +189,6 @@ Page {
                         passwordField.visible = false;
                         loginButton.opacity = 0.0;
                         loginButton.enabled = false;
-                        passwordField.text = "0000000000000000000000000000000000000000000000000000000000000000";
                         passwordField.text = "";
                         loggingInBusy.running = true;
 
@@ -232,7 +232,6 @@ Page {
                             passwordField.visible = false;
                             loginButton.opacity = 0.0;
                             loginButton.enabled = false;
-                            passwordField.text = "0000000000000000000000000000000000000000000000000000000000000000";
                             passwordField.text = "";
                             loggingInBusy.running = true;
 
