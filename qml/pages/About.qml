@@ -59,8 +59,7 @@ Page {
                             width: text.width
                             height: Theme.itemSizeSmall
                             verticalAlignment: Qt.AlignVCenter
-                            font.pixelSize: Theme.fontSizeExtraLarge
-                            font.bold: true
+                            font.pixelSize: Theme.fontSizeLarge
                             anchors.verticalCenter: parent.verticalCenter
                             leftPadding: Theme.paddingMedium
 
@@ -79,7 +78,6 @@ Page {
 
                         width: parent.width - (Theme.horizontalPageMargin * 2)
                         x: Theme.horizontalPageMargin
-                        height: aboutTextLabel.height
 
                         Label {
 
@@ -87,7 +85,7 @@ Page {
                             width: parent.width
                             font.pixelSize: Theme.fontSizeExtraSmall
                             wrapMode: Text.Wrap
-                            text: qsTr("A GUI app for the 1Password command-line tool on Sailfish OS.\n\nby Michael J. Barrett\n\nVersion 0.11\nLicensed under GNU GPLv3\n\nThanks to JSEHV on GitHub for the app icon.\n\nQuayCentral is an unofficial application and is in no way associated with 1Password or AgileBits, Inc.\n\nVersion %1 of the 1Password command-line tool is installed on your device.").arg(cliVersion);
+                            text: qsTr("A GUI app for the 1Password command-line tool on Sailfish OS.\n\nby Michael J. Barrett\n\nVersion 0.12\nLicensed under GNU GPLv3\n\nThank you to JSEHV on GitHub for contributing the app's icon.\n\nQuayCentral is an unofficial application and is in no way associated with 1Password or AgileBits, Inc.\n\nVersion %1 of the 1Password command-line tool is installed on your device.").arg(cliVersion);
                             topPadding: Theme.paddingLarge
                             bottomPadding: Theme.paddingLarge
 
@@ -95,67 +93,61 @@ Page {
 
                     }
 
-                    SectionHeader {
+                    Row {
 
-                        text: qsTr("Tip or View Source Code")
+                        width: parent.width
+                        height: Theme.paddingLarge
 
                     }
 
                     Row {
 
-                        width: parent.width
-                        height: Theme.paddingLarge * 2
+                        width: parent.width - (Theme.horizontalPageMargin * 2)
+                        x: Theme.horizontalPageMargin
 
-                    }
+                        Column {
 
-                    Row {
-
-                        width: parent.width
-                        height: Theme.itemSizeLarge
-
-                        Image {
-
-                            source: Theme.colorScheme == Theme.DarkOnLight ? "BMClogowithwordmark-black.png" : "BMClogowithwordmark-white.png"
-                            fillMode: Image.PreserveAspectFit
+                            width: parent.width * 0.5
                             height: Theme.itemSizeLarge
-                            anchors.verticalCenter: parent.verticalCenter
-                            anchors.horizontalCenter: parent.horizontalCenter
 
-                            MouseArea {
+                            Image {
 
-                                anchors.fill: parent
-                                onClicked: Qt.openUrlExternally("https://www.buymeacoffee.com/mjebdev");
+                                source: Theme.colorScheme == Theme.DarkOnLight ? "GitHub_Lockup_Black.svg" : "GitHub_Lockup_White.svg"
+                                fillMode: Image.PreserveAspectFit
+                                width: parent.width * 0.74
+                                anchors.verticalCenter: parent.verticalCenter
+                                x: parent.width * 0.13
+
+                                MouseArea {
+
+                                    anchors.fill: parent
+                                    onClicked: Qt.openUrlExternally("https://github.com/mjebdev/harbour-quaycentral");
+
+                                }
 
                             }
 
                         }
 
-                    }
+                        Column {
 
-                    Row {
+                            width: parent.width * 0.5
+                            height: Theme.itemSizeLarge
 
-                        width: parent.width
-                        height: Theme.paddingLarge * 2
+                            Image {
 
-                    }
+                                source: Theme.colorScheme == Theme.DarkOnLight ? "support_me_on_kofi_badge_beige.png" : "support_me_on_kofi_badge_dark.png" // text in badge to match as opposed to badge overall
+                                fillMode: Image.PreserveAspectFit
+                                width: parent.width * 0.74
+                                anchors.verticalCenter: parent.verticalCenter
+                                x: parent.width * 0.13
 
-                    Row {
+                                MouseArea {
 
-                        width: parent.width
-                        height: Theme.itemSizeMedium
+                                    anchors.fill: parent
+                                    onClicked: Qt.openUrlExternally("https://www.ko-fi.com/mjebdev");
 
-                        Image {
-
-                            source: Theme.colorScheme == Theme.DarkOnLight ? "GitHub_Lockup_Black.png" : "GitHub_Lockup_White.png"
-                            fillMode: Image.PreserveAspectFit
-                            height: Theme.itemSizeSmall
-                            anchors.verticalCenter: parent.verticalCenter
-                            anchors.horizontalCenter: parent.horizontalCenter
-
-                            MouseArea {
-
-                                anchors.fill: parent
-                                onClicked: Qt.openUrlExternally("https://github.com/mjebdev/harbour-quaycentral");
+                                }
 
                             }
 
