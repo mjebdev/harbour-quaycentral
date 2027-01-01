@@ -93,7 +93,7 @@ Page {
                 Label {
 
                     id: appVersionLabel
-                    text: "v0.12"
+                    text: "v0.12.1"
                     font.pixelSize: Theme.fontSizeSmall
                     color: Theme.secondaryHighlightColor
                     width: parent.width
