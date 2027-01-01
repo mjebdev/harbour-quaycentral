@@ -1,7 +1,7 @@
 # QuayCentral
 QuayCentral is a read-only and online-only GUI app for Sailfish OS that utilizes the 1Password Command-line Tool.  
 
-Version 0.12  
+Version 0.12.1  
 Licensed under GNU GPLv3  
 Tested on SFOS versions 4.5 & 5.2  
 
