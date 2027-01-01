@@ -85,7 +85,7 @@ Page {
                             width: parent.width
                             font.pixelSize: Theme.fontSizeExtraSmall
                             wrapMode: Text.Wrap
-                            text: qsTr("A GUI app for the 1Password command-line tool on Sailfish OS.\n\nby Michael J. Barrett\n\nVersion 0.12\nLicensed under GNU GPLv3\n\nThank you to JSEHV on GitHub for contributing the app's icon.\n\nQuayCentral is an unofficial application and is in no way associated with 1Password or AgileBits, Inc.\n\nVersion %1 of the 1Password command-line tool is installed on your device.").arg(cliVersion);
+                            text: qsTr("A GUI app for the 1Password command-line tool on Sailfish OS.\n\nby Michael J. Barrett\n\nVersion 0.12.1\nLicensed under GNU GPLv3\n\nThank you to JSEHV on GitHub for contributing the app's icon.\n\nQuayCentral is an unofficial application and is in no way associated with 1Password or AgileBits, Inc.\n\nVersion %1 of the 1Password command-line tool is installed on your device.").arg(cliVersion);
                             topPadding: Theme.paddingLarge
                             bottomPadding: Theme.paddingLarge
 
