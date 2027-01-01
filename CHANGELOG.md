@@ -2,7 +2,7 @@
 
 ## 0.12.1 - 2027-01-01
 
-- Minor formatting fix for .desktop file that prevented build on OBS.
+- Minor fix for formatting error in .desktop file that prevented build on OBS.
 - Version number on Sign-in page was incorrect.
 
 ## 0.12 - 2026-12-27
